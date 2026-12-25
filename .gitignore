@@ -1,0 +1,6 @@
+# local database and raw data (download instructions are in data/README.md)
+nhanes.db
+data/*.xpt
+data/*.XPT
+__pycache__/
+*.pyc
