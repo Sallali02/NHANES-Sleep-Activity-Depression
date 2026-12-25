@@ -1,0 +1,20 @@
+term,se_linearisation,se_jackknife,ratio
+Intercept,0.4399,0.445,1.01
+sleep_cat: <6 h,0.1572,0.159,1.01
+sleep_cat: 6-<7 h,0.2332,0.2349,1.01
+sleep_cat: 9+ h,0.1594,0.1599,1.0
+mvpa_leisure_cat: 0 min,0.2571,0.2584,1.01
+mvpa_leisure_cat: 1-149 min,0.273,0.2739,1.0
+mvpa_leisure_cat: 300+ min,0.3311,0.3322,1.0
+age_grp: 30-44,0.2414,0.2442,1.01
+age_grp: 45-59,0.1455,0.1482,1.02
+age_grp: 60+,0.2324,0.2344,1.01
+gender: Female,0.1781,0.1787,1.0
+race_eth: Mexican American,0.3041,0.3077,1.01
+race_eth: Non-Hispanic Asian,0.1839,0.1853,1.01
+race_eth: Non-Hispanic Black,0.1603,0.1611,1.0
+race_eth: Other Hispanic,0.2548,0.2558,1.0
+race_eth: Other/Multiracial,0.2197,0.2211,1.01
+edu_grp: Less than high school,0.288,0.291,1.01
+edu_grp: High school/GED,0.3199,0.3227,1.01
+edu_grp: Some college/AA,0.3161,0.3192,1.01
